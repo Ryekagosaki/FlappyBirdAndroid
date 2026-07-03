@@ -1,0 +1,52 @@
+[
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/native_bridge.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/native_bridge.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/native_bridge.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/AudioEngine.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/AudioEngine.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/AudioEngine.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/Game.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/Game.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/Game.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/Renderer.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/Renderer.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/Renderer.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/TextureAtlas.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/TextureAtlas.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/TextureAtlas.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/ParticleSystem.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/ParticleSystem.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/ParticleSystem.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/RankingSystem.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/RankingSystem.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/RankingSystem.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/StorageManager.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/StorageManager.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/StorageManager.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/ShopSystem.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/ShopSystem.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/ShopSystem.cpp"
+},
+{
+  "directory": "/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a",
+  "command": "/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/home/azmi-ayam/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dflappycpp_EXPORTS -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp -I/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -Wall -Wextra -Werror -fno-limit-debug-info  -fPIC -o CMakeFiles/flappycpp.dir/core/BadgeRenderer.cpp.o -c /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/BadgeRenderer.cpp",
+  "file": "/home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/cpp/core/BadgeRenderer.cpp"
+}
+]

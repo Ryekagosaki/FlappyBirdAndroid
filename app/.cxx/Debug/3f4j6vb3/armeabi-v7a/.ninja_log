@@ -1,0 +1,16 @@
+# ninja log v5
+8	2152	1783050351008430598	CMakeFiles/flappycpp.dir/native_bridge.cpp.o	ff9efbef06d475b4
+9	2173	1783050351033430834	CMakeFiles/flappycpp.dir/core/Game.cpp.o	f773ac28982da3fc
+9	2024	1783050350879429375	CMakeFiles/flappycpp.dir/core/Renderer.cpp.o	3aa89be1e7420316
+1	2096	1783049148898498249	CMakeFiles/flappycpp.dir/core/AudioEngine.cpp.o	c34f59b169296d38
+2174	2222	1783050351086431337	/home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/cxx/Debug/3f4j6vb3/obj/armeabi-v7a/libflappycpp.so	d686ac4255784528
+16	3346	1783055505289376603	CMakeFiles/flappycpp.dir/core/TextureAtlas.cpp.o	8d577a016487956b
+12	3405	1783055505326376643	CMakeFiles/flappycpp.dir/core/Renderer.cpp.o	3aa89be1e7420316
+9	3501	1783055505458376787	CMakeFiles/flappycpp.dir/core/ParticleSystem.cpp.o	c21d53e8f9e16239
+17	5459	1783055507424378929	CMakeFiles/flappycpp.dir/core/StorageManager.cpp.o	2ecdf1811fbf0e1d
+12	5710	1783055507672379199	CMakeFiles/flappycpp.dir/native_bridge.cpp.o	ff9efbef06d475b4
+3346	5820	1783055507770379306	CMakeFiles/flappycpp.dir/core/RankingSystem.cpp.o	40f55b86e463efdc
+12	5983	1783055507922379471	CMakeFiles/flappycpp.dir/core/Game.cpp.o	f773ac28982da3fc
+3408	6155	1783055508123379690	CMakeFiles/flappycpp.dir/core/ShopSystem.cpp.o	8c2ac5f7556520c9
+3502	6174	1783055508138379706	CMakeFiles/flappycpp.dir/core/BadgeRenderer.cpp.o	1574cc21cc178482
+6175	6289	1783055508259379838	/home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/cxx/Debug/3f4j6vb3/obj/armeabi-v7a/libflappycpp.so	7533f674e1434061

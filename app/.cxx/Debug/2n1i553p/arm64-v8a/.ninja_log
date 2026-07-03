@@ -1,0 +1,6 @@
+# ninja log v5
+1	1202	1783049104002363059	CMakeFiles/flappycpp.dir/core/AudioEngine.cpp.o	14c352b69856511c
+3	1229	1783049104038363167	CMakeFiles/flappycpp.dir/core/Renderer.cpp.o	29aebb5b48e7995
+0	1446	1783049104254363818	CMakeFiles/flappycpp.dir/native_bridge.cpp.o	9e4df185f40bd5b2
+2	1504	1783049104311363990	CMakeFiles/flappycpp.dir/core/Game.cpp.o	c74b3d308aa429f3
+1504	1546	1783049104358364131	/home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/cxx/Debug/2n1i553p/obj/arm64-v8a/libflappycpp.so	54a4f213ab620e52

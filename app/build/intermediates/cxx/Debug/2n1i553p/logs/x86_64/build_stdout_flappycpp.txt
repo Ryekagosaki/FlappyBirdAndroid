@@ -1,0 +1,6 @@
+ninja: Entering directory `/home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/2n1i553p/x86_64'
+[1/5] Building CXX object CMakeFiles/flappycpp.dir/core/Renderer.cpp.o
+[2/5] Building CXX object CMakeFiles/flappycpp.dir/core/AudioEngine.cpp.o
+[3/5] Building CXX object CMakeFiles/flappycpp.dir/native_bridge.cpp.o
+[4/5] Building CXX object CMakeFiles/flappycpp.dir/core/Game.cpp.o
+[5/5] Linking CXX shared library /home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/cxx/Debug/2n1i553p/obj/x86_64/libflappycpp.so

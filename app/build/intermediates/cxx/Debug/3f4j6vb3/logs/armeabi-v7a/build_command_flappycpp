@@ -1,0 +1,4 @@
+/home/azmi-ayam/Android/Sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/3f4j6vb3/armeabi-v7a \
+  flappycpp

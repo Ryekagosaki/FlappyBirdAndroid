@@ -1,0 +1,4 @@
+/home/azmi-ayam/Android/Sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /home/azmi-ayam/projek/FlappyCppAndroid/app/.cxx/Debug/2n1i553p/x86_64 \
+  flappycpp

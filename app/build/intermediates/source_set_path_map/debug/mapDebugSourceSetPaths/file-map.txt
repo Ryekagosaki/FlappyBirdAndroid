@@ -1,0 +1,7 @@
+com.example.flappycpp.app-pngs-0 /home/azmi-ayam/projek/FlappyCppAndroid/app/build/generated/res/pngs/debug
+com.example.flappycpp.app-resValues-1 /home/azmi-ayam/projek/FlappyCppAndroid/app/build/generated/res/resValues/debug
+com.example.flappycpp.app-packageDebugResources-2 /home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.flappycpp.app-packageDebugResources-3 /home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.flappycpp.app-debug-4 /home/azmi-ayam/projek/FlappyCppAndroid/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.flappycpp.app-debug-5 /home/azmi-ayam/projek/FlappyCppAndroid/app/src/debug/res
+com.example.flappycpp.app-main-6 /home/azmi-ayam/projek/FlappyCppAndroid/app/src/main/res
