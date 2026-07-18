@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace "com.example.flappycpp"
+    namespace "com.texteditor.mobile"
     compileSdk 35
     ndkVersion "27.0.12077973"
 
     defaultConfig {
-        applicationId "com.example.flappycpp"
+        applicationId "com.texteditor.mobile"
         minSdk 23
         targetSdk 35
         versionCode 1
@@ -16,7 +16,7 @@ android {
 
         externalNativeBuild {
             cmake {
-                cppFlags "-std=c++17 -Wall -Wextra -Werror"
+                cppFlags "-std=c++17"
                 arguments "-DANDROID_STL=c++_static"
             }
         }
@@ -29,12 +29,5 @@ android {
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
-    }
-
-    externalNativeBuild {
-        cmake {
-            path "src/main/cpp/CMakeLists.txt"
-            version "3.22.1"
-        }
     }
 }
