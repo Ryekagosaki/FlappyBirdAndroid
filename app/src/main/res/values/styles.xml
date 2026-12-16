@@ -1,9 +1,11 @@
 <resources>
     <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
-        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowFullscreen">false</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowActionBar">false</item>
-        <item name="android:fontFamily">sans</item>
-        <item name="android:colorAccent">#F4D35E</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#4A90D9</item>
+        <item name="android:colorPrimary">#2D2D30</item>
+        <item name="android:colorPrimaryDark">#1E1E1E</item>
     </style>
 </resources>
